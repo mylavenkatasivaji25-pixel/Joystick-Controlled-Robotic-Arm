@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Joystick to joint signal map</title>
+  <desc id="desc">Arduino Uno maps joystick axes on A0 through A3 to the base, shoulder, elbow and gripper on D3, D5, D6 and D9. Button inputs D7 and D8 go to the serial monitor.</desc>
+  <rect width="960" height="360" rx="18" fill="#0b1c22"/>
+  <rect x="253" y="19" width="362" height="263" rx="13" fill="#113339" stroke="#28605f"/>
+  <g font-family="Arial, sans-serif" fill="#effffc" font-size="23">
+    <g fill="#a4cdc9" font-size="17" font-weight="bold" letter-spacing="1.4">
+      <text x="40" y="52">JOYSTICKS</text>
+      <text x="434" y="52" text-anchor="middle">ARDUINO UNO</text>
+      <text x="687" y="52">SERVO</text>
+      <text x="919" y="52" text-anchor="end">LIMITS</text>
+    </g>
+    <g transform="translate(0 97)">
+      <text x="40" y="5">J1 · X</text>
+      <path d="M135 -3H244m-9 -7 9 7-9 7M628 -3H671m-9 -7 9 7-9 7" stroke="#61f0c4" stroke-width="3" fill="none"/>
+      <g fill="#61f0c4" font-family="Consolas, monospace" font-weight="bold">
+        <text x="284" y="5">A0</text>
+        <text x="585" y="5" text-anchor="end">D3</text>
+      </g>
+      <path d="M341 -3H394l10 -11 16 21 15 -19 16 18 11 -9H526" stroke="#649998" stroke-width="2" fill="none"/>
+      <text x="687" y="5">Base</text>
+      <text x="919" y="5" fill="#ffbe75" text-anchor="end">0–180°</text>
+    </g>
+    <g transform="translate(0 150)">
+      <text x="40" y="5">J1 · Y</text>
+      <path d="M135 -3H244m-9 -7 9 7-9 7M628 -3H671m-9 -7 9 7-9 7" stroke="#61f0c4" stroke-width="3" fill="none"/>
+      <g fill="#61f0c4" font-family="Consolas, monospace" font-weight="bold">
+        <text x="284" y="5">A1</text>
+        <text x="585" y="5" text-anchor="end">D5</text>
+      </g>
+      <path d="M341 -3H394l10 -11 16 21 15 -19 16 18 11 -9H526" stroke="#649998" stroke-width="2" fill="none"/>
+      <text x="687" y="5">Shoulder</text>
+      <text x="919" y="5" fill="#ffbe75" text-anchor="end">0–60°</text>
+    </g>
+    <g transform="translate(0 203)">
+      <text x="40" y="5">J2 · X</text>
+      <path d="M135 -3H244m-9 -7 9 7-9 7M628 -3H671m-9 -7 9 7-9 7" stroke="#8dcaff" stroke-width="3" fill="none"/>
+      <g fill="#8dcaff" font-family="Consolas, monospace" font-weight="bold">
+        <text x="284" y="5">A2</text>
+        <text x="585" y="5" text-anchor="end">D6</text>
+      </g>
+      <path d="M341 -3H394l10 -11 16 21 15 -19 16 18 11 -9H526" stroke="#649998" stroke-width="2" fill="none"/>
+      <text x="687" y="5">Elbow</text>
+      <text x="919" y="5" fill="#ffbe75" text-anchor="end">0–60°</text>
+    </g>
+    <g transform="translate(0 256)">
+      <text x="40" y="5">J2 · Y</text>
+      <path d="M135 -3H244m-9 -7 9 7-9 7M628 -3H671m-9 -7 9 7-9 7" stroke="#8dcaff" stroke-width="3" fill="none"/>
+      <g fill="#8dcaff" font-family="Consolas, monospace" font-weight="bold">
+        <text x="284" y="5">A3</text>
+        <text x="585" y="5" text-anchor="end">D9</text>
+      </g>
+      <path d="M341 -3H394l10 -11 16 21 15 -19 16 18 11 -9H526" stroke="#649998" stroke-width="2" fill="none"/>
+      <text x="687" y="5">Gripper</text>
+      <text x="919" y="5" fill="#ffbe75" text-anchor="end">0–60°</text>
+    </g>
+    <path d="M40 298H919" stroke="#315056"/>
+    <text x="40" y="334" font-size="20" fill="#c7e4e5">J1 switch · D7</text>
+    <text x="253" y="334" font-size="20" fill="#c7e4e5">J2 switch · D8</text>
+    <text x="919" y="334" font-size="20" fill="#c7e4e5" text-anchor="end">Serial Monitor · 9600 baud</text>
+  </g>
+</svg>

@@ -55,6 +55,4 @@ g++ -std=c++17 -Wall -Wextra -Werror -pedantic -Itests/fakes tests/test_arm.cpp 
 
 These checks cover the control logic. They do not measure physical travel, servo timing or current draw. The original team report describes joystick movement and serial button checks on the assembled arm.
 
-## Project background
 
-A team R&D project in Electrical and Electronics Engineering at Chaitanya Bharathi Institute of Technology, Hyderabad. This repository contains the Arduino sketch transcribed from the team report, a matching connection guide and host-side tests.
